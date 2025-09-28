@@ -1,0 +1,40 @@
+html{
+    box-sizing: border-box;
+}
+*,*::after,*::before{
+    box-sizing:inherit ;
+}
+:root{
+    --light: #74777a;
+}
+.input-section{
+    gap: 1.5rem;
+    margin-top: 2rem;
+
+}
+.todo-input{
+    flex-basis: 60%;
+}
+.todo-list-heading{
+    font-size: 1.3rem;
+    font-style: bold;
+    font-weight: 500;
+    margin-top: 2rem;
+}
+.todo-no{
+    flex-basis: 5%;
+}
+.todo-detail{
+    flex-basis: 55%;
+}
+.todo-status{
+    flex-basis: 10%;
+}
+.todo-action{
+    flex-basis:15%;
+}
+.todo-item{
+    font-size: 1.2rem;
+    color: var(--light);
+    padding-bottom: 0.5rem;
+}
